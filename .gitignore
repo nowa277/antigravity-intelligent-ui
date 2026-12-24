@@ -1,0 +1,7 @@
+node_modules/
+dist/view.js
+dist/view.css
+dist/app.html
+dist/server.cjs
+*.log
+.env

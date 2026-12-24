@@ -1,0 +1,39 @@
+{
+  "name": "antigravity-intelligent-ui",
+  "version": "0.1.0",
+  "description": "Open Intelligent UI renderer plugin for Google Antigravity",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/server.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:browser": "node --test tests/browser.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "1.7.5",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@open-intelligent-ui/core": "0.5.0",
+    "@open-intelligent-ui/react": "0.5.0",
+    "@ui-sdk/core": "0.1.0-beta.13",
+    "@ui-sdk/react": "0.1.0-beta.13",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "158.0.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

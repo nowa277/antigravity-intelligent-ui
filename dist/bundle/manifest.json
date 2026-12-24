@@ -1,0 +1,10 @@
+{
+  "server.cjs": {
+    "chunks": 10,
+    "sha256": "f05e1ac4b922fe07b0c482601dd4e1553b8c0e5ddf99f4bbb24e95ca4bfb61ef"
+  },
+  "app.html": {
+    "chunks": 24,
+    "sha256": "c6e7cafb9e5772157f1c27e8087ebda940bf1164864244ad77de9967e5985320"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "intelligent-ui",
+  "version": "0.1.0",
+  "description": "Automatically generate interactive calculators, charts, comparisons and explainers inside Antigravity conversations.",
+  "author": {
+    "name": "nowa277",
+    "url": "https://github.com/nowa277"
+  },
+  "license": "MIT",
+  "displayName": "Intelligent UI",
+  "homepage": "https://github.com/nowa277/antigravity-intelligent-ui",
+  "repository": "https://github.com/nowa277/antigravity-intelligent-ui",
+  "keywords": [
+    "generative-ui",
+    "interactive",
+    "charts",
+    "visualization"
+  ]
+}

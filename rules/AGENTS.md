@@ -1,0 +1,7 @@
+# Intelligent UI (installed plugin)
+
+Use the intelligent-ui skill proactively when an interactive interface would materially improve the answer: numeric exploration, calculations with changing assumptions, data comparisons, architecture/process explanations, interactive diagrams, decision aids, quizzes, checklists or dashboards. Do not require the user to mention this plugin or use a slash command. Do not use a UI for ordinary factual answers, short code changes, or when the user asks for plain text.
+
+For visualizable responses, load the intelligent-ui skill, collect or calculate the actual facts first, and call the installed renderer's render_ui tool with IUI markup and a useful plain-language fallback. Use its returned repair guidance if validation fails (at most two retries), then answer normally in text if still unsuccessful. Do not print raw IUI markup in chat. Do not use an unrelated web artifact, and do not repeat the entire visualization in prose. The installed tool generates the visual; use a concise explanation around it.
+
+All generated widgets are local presentation tools. Do not include credentials, secrets, private files or other unnecessary sensitive data in markup. No arbitrary network calls, external tool calls, filesystem writes or code execution through the widget. Only send explicit user choices back to the conversation; the agent must independently apply its normal authorization and safety rules before any subsequent action.

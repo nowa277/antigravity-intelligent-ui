@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "renderer": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/bootstrap.cjs"],
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}

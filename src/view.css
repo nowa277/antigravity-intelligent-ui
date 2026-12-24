@@ -1,0 +1,8 @@
+:root {color-scheme: light; font-family: system-ui,sans-serif; color:#292929; background:transparent}
+:root[data-theme="dark"] {color-scheme:dark;color:#e4e4e7}
+* {box-sizing:border-box}
+html,body,#root {margin:0; width:100%; min-width:0; background:transparent}
+main {width:100%; min-width:0; overflow-wrap:anywhere}
+.status,.fallback {font-size:13px; line-height:1.5; padding:8px 10px; white-space:pre-wrap; overflow-wrap:anywhere}
+.status {opacity:.75}
+summary {cursor:pointer}
